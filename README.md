@@ -13,8 +13,7 @@ The contact address is `mail.mazharul@yahoo.com`.
 
 ## Publish with GitHub Pages
 
-This repository is named `greenfram.github.io`, so its site address is:
+This portfolio is published through GitHub Pages at:
 
-**https://greenfram.github.io/**
 
 In the repository, open **Settings → Pages** and choose **Deploy from a branch**, then select `main` and `/ (root)` as the folder. Save the settings; GitHub Pages will publish the site after a short wait.
