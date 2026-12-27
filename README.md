@@ -1,18 +1,15 @@
-# Greenfram Farm portfolio
+# Md Mazharul Islam — Farm Worker Portfolio
 
-A lightweight, responsive farm portfolio for GitHub Pages. It uses plain HTML and CSS—no build step or dependencies.
+A lightweight, responsive international farm-job portfolio for GitHub Pages. It uses plain HTML and CSS—no build step or dependencies.
 
-## Personalize your portfolio
+The page highlights:
 
-Edit `index.html` to replace the starter details:
+- Hands-on agricultural experience
+- Crop care, harvesting, field maintenance, and packing
+- Reliability, teamwork, English communication, and physical readiness
+- Availability for farm work in Canada or other countries
 
-- Change “Greenfram Farm” and the welcome text to your farm name and story.
-- Update the harvest examples to match what you grow and when it is available.
-- Replace `hello@yourfarm.com` with your email address.
-- Update the image URLs and descriptions if you want to show your own farm.
-- Adjust the page title and description in the `<head>` to match your farm.
-
-The sample crops and farm descriptions are starter copy; make sure they accurately describe your farm before sharing the site.
+The contact address is `mail.mazharul@yahoo.com`.
 
 ## Publish with GitHub Pages
 
