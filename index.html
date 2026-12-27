@@ -14,7 +14,7 @@
   <body>
     <header class="site-header">
       <a class="brand" href="#home" aria-label="Md Mazharul Islam home">
-        <span class="brand-mark" aria-hidden="true">g</span>
+        <span class="brand-mark" aria-hidden="true">m</span>
         <span>Md Mazharul <span class="brand-light">Islam</span></span>
       </a>
       <nav class="main-nav" aria-label="Main navigation">
@@ -22,6 +22,10 @@
         <a href="#harvest">Experience</a>
         <a href="#values">Skills</a>
         <a class="nav-cta" href="#contact">Contact me <span aria-hidden="true">↗</span></a>
+        <button class="theme-toggle" type="button" aria-label="Switch to dark mode" title="Switch to dark mode">
+          <span class="theme-icon theme-icon-light" aria-hidden="true">☀</span>
+          <span class="theme-icon theme-icon-dark" aria-hidden="true">☾</span>
+        </button>
       </nav>
     </header>
 
@@ -128,5 +132,28 @@
       <p>mail.mazharul@yahoo.com</p>
       <a href="#home">Back to top ↑</a>
     </footer>
+    <script>
+      const themeToggle = document.querySelector(".theme-toggle");
+      const themeMeta = document.querySelector('meta[name="theme-color"]');
+      const savedTheme = localStorage.getItem("portfolio-theme");
+      const preferredTheme = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+
+      function applyTheme(theme) {
+        document.documentElement.dataset.theme = theme;
+        const isDark = theme === "dark";
+        themeToggle.setAttribute("aria-label", isDark ? "Switch to light mode" : "Switch to dark mode");
+        themeToggle.setAttribute("title", isDark ? "Switch to light mode" : "Switch to dark mode");
+        themeToggle.setAttribute("aria-pressed", isDark ? "true" : "false");
+        themeMeta.setAttribute("content", isDark ? "#111713" : "#f5f3e9");
+      }
+
+      applyTheme(savedTheme || preferredTheme);
+
+      themeToggle.addEventListener("click", () => {
+        const nextTheme = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
+        localStorage.setItem("portfolio-theme", nextTheme);
+        applyTheme(nextTheme);
+      });
+    </script>
   </body>
 </html>
